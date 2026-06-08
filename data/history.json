@@ -1,0 +1,710 @@
+[
+  {
+    "id": 1,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-23 23:41:08",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 2,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-23 23:41:25",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 3,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-23 23:44:07",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 4,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-23 23:44:24",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 5,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 00:17:13",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 6,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 00:17:23",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 7,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 00:18:50",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 8,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 00:21:33",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 9,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 00:21:45",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 10,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 00:24:22",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 11,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 00:24:35",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 12,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 00:31:46",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 13,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 00:31:55",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 14,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 00:36:17",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 15,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 00:36:28",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 16,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 00:44:41",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 17,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 00:44:53",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 18,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 01:24:28",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 19,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 01:24:40",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 20,
+    "query": "FastAPI 路由",
+    "top_k": 5,
+    "time": "2026-05-24 01:30:44",
+    "hit_count": 5,
+    "hits": [
+      {
+        "score": 1.0,
+        "doc": "test.md",
+        "pid": 1,
+        "text": "FastAPI"
+      },
+      {
+        "score": 0.42825469121488824,
+        "doc": "lesson1.md",
+        "pid": 1,
+        "text": "# FastAPI 入门"
+      },
+      {
+        "score": 0.39593792636016906,
+        "doc": "example.md",
+        "pid": 20,
+        "text": "FastAPI 是一个现代 Python Web 框架，支持异步编程和自动生成 Swagger UI 文档。通过 FastAPI，可以快速构建 API 服务，定义 GET、POST 等请求接口，并自动校验参数类型。FastAPI 还支持依赖注入、中间件和 WebSocket，适合构建高性能、可维护的后端服务。在课堂项目中，FastAPI 可以将离线检索功能封装成接口，便于前端调用。"
+      },
+      {
+        "score": 0.27064415564898325,
+        "doc": "fastapi_qa.md",
+        "pid": 1,
+        "text": "# FastAPI 是什么？\nFastAPI 是一个基于 Python 的现代 Web 框架，专为构建 API 而设计。它使用 Python 类型提示实现请求体验证、序列化和自动生成文档。FastAPI 基于 Starlette（Web 部分）和 Pydantic（数据验证部分）构建，性能接近 Node.js 和 Go 语言编写的框架，是目前最流行的 Python API 框架之一。"
+      },
+      {
+        "score": 0.220870210505682,
+        "doc": "fastapi_qa.md",
+        "pid": 8,
+        "text": "# 什么是依赖注入？\n依赖注入是 FastAPI 通过 `Depends()` 实现的一种设计模式，用于管理共享逻辑和资源。可以将数据库连接、认证检查、分页等通用逻辑定义为一个函数，然后在路由参数中通过 `Depends(function)` 引入。FastAPI 会自动调用依赖函数并注入返回值。依赖可以嵌套，支持在依赖中使用其他依赖，形成依赖树。"
+      }
+    ],
+    "tag": "Python"
+  },
+  {
+    "id": 21,
+    "query": "Python 变量",
+    "top_k": 3,
+    "time": "2026-05-24 01:30:53",
+    "hit_count": 3,
+    "hits": [
+      {
+        "score": 0.17887217811983747,
+        "doc": "python_basics.md",
+        "pid": 14,
+        "text": "# 什么是列表推导式？\n列表推导式是一种简洁创建列表的方式，语法为 `[表达式 for 变量 in 可迭代对象 if 条件]`。例如 `[x**2 for x in range(10) if x % 2 == 0]` 会生成 0 到 8 中偶数的平方列表。它比传统的 for 循环更简洁高效，但不建议在推导式中编写过于复杂的逻辑。"
+      },
+      {
+        "score": 0.14173367562850112,
+        "doc": "python_basics.md",
+        "pid": 12,
+        "text": "# 面向对象编程中的类和对象是什么？\n类（class）是创建对象的蓝图，使用 `class` 关键字定义。对象是类的实例。类中可以定义属性（变量）和方法（函数）。构造方法 `__init__()` 在创建对象时自动调用。示例：`class Dog: def __init__(self, name): self.name = name`。实例方法第一个参数必须是 `self`，指向实例本身。"
+      },
+      {
+        "score": 0.12001752825050402,
+        "doc": "python_basics.md",
+        "pid": 1,
+        "text": "# Python 变量需要声明类型吗？\nPython 是动态类型语言，变量不需要提前声明类型。直接赋值即可创建变量，例如 `x = 10` 会创建一个整数变量，`name = \"Alice\"` 会创建一个字符串变量。Python 解释器会根据赋值的值自动推断变量类型，并且变量可以随时重新赋值为不同类型的值。"
+      }
+    ],
+    "tag": "Python"
+  }
+]

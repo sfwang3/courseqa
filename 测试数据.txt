@@ -1,0 +1,209 @@
+CourseQA 测试数据 — 复制粘贴用
+====================================
+
+
+====================================
+第一部分：基础任务 1-8
+====================================
+
+
+【基础 1】项目整体介绍（口头说明，无需测试数据）
+
+
+【基础 2】项目目录结构
+  终端命令：
+    dir /b /ad
+
+
+【基础 3】知识库文件
+  终端命令：
+    dir data\md
+    type data\md\python_basics.md | more
+    start data\md\python_basics.md
+
+
+【基础 4】项目启动
+  终端命令：
+    uvicorn app:app --reload
+
+  浏览器确认：
+    http://127.0.0.1:8000/health
+
+
+【基础 5】/docs 页面与接口
+  浏览器打开：
+    http://127.0.0.1:8000/docs
+
+
+【基础 6】基础检索演示
+
+  方法 A — Swagger UI 填参数（推荐）：
+    点击 GET /query → "Try it out"
+    分别填入：
+      query     = Python 变量
+      top_k     = 3
+      method    = tfidf
+      min_score = 0.0
+    点击 "Execute"
+
+  方法 B — 浏览器直接访问 URL：
+    http://127.0.0.1:8000/query?query=Python 变量&top_k=3&method=tfidf
+
+  再测一次：
+  方法 A — Swagger UI 填参数：
+      query     = FastAPI 路由
+      top_k     = 5
+      method    = tfidf
+      min_score = 0.0
+
+  方法 B — 浏览器直接访问：
+    http://127.0.0.1:8000/query?query=FastAPI 路由&top_k=5&method=tfidf
+
+
+【基础 7】核心流程讲解（口头 + 代码展示，无需测试数据）
+
+
+【基础 8】关键代码讲解（代码展示，无需测试数据）
+
+
+====================================
+第二部分：升级任务 1-10
+====================================
+
+
+【升级 1】增加新的检索方法（展示代码，无需测试数据）
+  代码位置：core/qa_engine.py
+  展示函数：search_count()、prepare_bm25()、search_bm25()
+
+
+【升级 2】多种检索方法切换
+
+  方法 A — Swagger UI 填参数（三次分别执行）：
+    测试 1 — TF-IDF：
+      query = Python 变量 | top_k = 3 | method = tfidf | min_score = 0.0
+    测试 2 — Count：
+      query = Python 变量 | top_k = 3 | method = count | min_score = 0.0
+    测试 3 — BM25：
+      query = Python 变量 | top_k = 3 | method = bm25 | min_score = 0.0
+
+  方法 B — 浏览器直接访问 URL（三个标签页分别打开）：
+    http://127.0.0.1:8000/query?query=Python 变量&top_k=3&method=tfidf
+    http://127.0.0.1:8000/query?query=Python 变量&top_k=3&method=count
+    http://127.0.0.1:8000/query?query=Python 变量&top_k=3&method=bm25
+
+
+【升级 3】不同检索方法结果对比
+
+  方法 A — Swagger UI 填参数：
+    点击 GET /query/compare → "Try it out"
+      query     = Python 变量
+      top_k     = 3
+      min_score = 0.0
+    点击 "Execute"
+
+  方法 B — 浏览器直接访问：
+    http://127.0.0.1:8000/query/compare?query=Python 变量&top_k=3
+
+  方法 C — Gradio 前端（启动后点「三种方法对比」Tab）：
+    python app_ui.py
+    http://127.0.0.1:7860
+
+
+【升级 4】相似度阈值判断
+
+  方法 A — Swagger UI 填参数：
+      query     = 量子计算
+      top_k     = 5
+      method    = tfidf
+      min_score = 0.5
+    点击 "Execute"
+
+  方法 B — 浏览器直接访问：
+    http://127.0.0.1:8000/query?query=量子计算&top_k=5&min_score=0.5
+
+  预期返回：{"message": "知识库中可能没有相关内容（相似度低于阈值）", "hit_count": 0}
+
+
+【升级 5】知识库文件列表
+
+  方法 A — Swagger UI：
+    点击 GET /documents → "Try it out" → "Execute"
+
+  方法 B — 浏览器直接访问：
+    http://127.0.0.1:8000/documents
+
+
+【升级 6】重建索引
+
+  步骤 1 — 查看当前状态：
+    Swagger UI → GET /health → "Execute"
+    或浏览器：http://127.0.0.1:8000/health
+
+  步骤 2 — 在 data/md/ 中新增一个 .md 文件
+
+  步骤 3 — 重建索引：
+    Swagger UI → POST /reindex → "Try it out" → "Execute"
+    或 curl：
+      curl -X POST http://127.0.0.1:8000/reindex
+
+  步骤 4 — 确认 chunk 数已更新：
+    GET /health
+
+
+【升级 7】前端页面
+  启动：python app_ui.py
+  打开：http://127.0.0.1:7860
+
+
+【升级 8】前端方法选择
+  在 Gradio 中操作：
+    1. 检索方法选 TF-IDF → 输入问题 → 检索
+    2. 切换 Count → 同一问题 → 检索
+    3. 切换 BM25 → 同一问题 → 检索
+  测试问题：Python 变量需要声明类型吗
+
+
+【升级 9】知识库展示
+  终端命令：
+    dir data\md
+    start data\md\python_basics.md
+    start data\md\fastapi_qa.md
+
+
+【升级 10】批量提问
+
+  方法 A — Swagger UI 填请求体：
+    点击 POST /query/batch → "Try it out"
+    请求体粘贴：
+    {
+      "queries": [
+        "Python 变量需要声明类型吗",
+        "FastAPI 如何定义路由",
+        "什么是列表推导式"
+      ],
+      "top_k": 3,
+      "method": "tfidf",
+      "min_score": 0.0
+    }
+    点击 "Execute"
+
+  方法 B — curl 命令行：
+    curl -X POST http://127.0.0.1:8000/query/batch ^
+      -H "Content-Type: application/json" ^
+      -d "{\"queries\":[\"Python 变量需要声明类型吗\",\"FastAPI 如何定义路由\",\"什么是列表推导式\"],\"top_k\":3,\"method\":\"tfidf\",\"min_score\":0.0}"
+
+  方法 C — Gradio 前端：
+    点击「批量检索」Tab → 每行一个问题 → 点击「批量检索」
+
+
+====================================
+附录：其他常用接口
+====================================
+
+查看全部历史：GET /history
+按关键词搜索：GET /history/search?keyword=Python
+按标签查询：GET /history/tag?tag=Python
+导出 CSV：GET /history/export
+删除单条：DELETE /history/1
+清空全部：DELETE /history
+统计数据：GET /stats
